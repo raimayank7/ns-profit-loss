@@ -8,7 +8,7 @@
 (function (root) {
   'use strict';
   function n(v) { var x = parseFloat(String(v == null ? '' : v).replace(/,/g, '')); return isFinite(x) ? x : 0; }
-  function r2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+  function r2(x) { return Math.round((+x + Number.EPSILON) * 100) / 100; }
   function d(s) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) : null; }
   var DAY = 864e5;
   function fyOf(t) { var x = new Date(t), y = x.getUTCFullYear(); return x.getUTCMonth() >= 3 ? y : y - 1; }
